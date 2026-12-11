@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Prototyp 1 – Coach beim Vorbereiten</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="logo">Ideen<span>portal</span></div>
+  <span class="tag">Prototyp · Coach-Modul</span>
+  <div class="spacer"></div>
+  <button class="schalter" onclick="document.body.classList.toggle('ohne-begruendung')">Begründung ein/aus</button>
+  <div class="avatar">LM</div>
+</header>
+
+<section class="kampagne">
+  <small>Kampagne · noch 12 Tage</small>
+  <h1>Wie verkürzen wir die Wartezeit im Kundenservice?</h1>
+</section>
+
+<nav class="schritte">
+  <a class="schritt aktiv" href="1_vorbereiten.html"><span class="nr">1</span>Vorbereiten</a>
+  <span class="pfeil">›</span>
+  <a class="schritt" href="2_sammeln.html"><span class="nr">2</span>Sammeln</a>
+  <span class="pfeil">›</span>
+  <a class="schritt" href="3_vertiefen.html"><span class="nr">3</span>Vertiefen</a>
+  <a class="schritt einreichen" href="index.html"><span class="nr">→</span>Einreichen</a>
+</nav>
+
+<main class="haupt">
+  <div>
+    <div class="karte">
+      <h2>Die Aufgabe in deinen Worten</h2>
+      <p class="unter">Bevor du Ideen sammelst: Was ist hier eigentlich das Problem? Schreib es so, wie du es einer Kollegin erklären würdest.</p>
+
+      <label class="feld">Worum geht es?</label>
+      <textarea class="eingabe" rows="3">Kunden hängen zu lange in der Hotline, vor allem montags. Viele rufen wegen derselben drei Fragen an.</textarea>
+
+      <label class="feld">Für wen soll sich etwas ändern?</label>
+      <textarea class="eingabe" rows="2" placeholder="Deine Antwort auf die Frage des Coaches …"></textarea>
+
+      <div class="reihe">
+        <a class="knopf" href="2_sammeln.html">Weiter zum Sammeln</a>
+        <span style="color:var(--grau);font-size:13px">Dauert etwa 3 Minuten</span>
+      </div>
+    </div>
+  </div>
+
+  <aside class="coach">
+    <div class="coach-kopf">
+      <div class="coach-icon">?</div>
+      <div><b>Ideen-Coach</b><span>fragt nach, bewertet nicht</span></div>
+    </div>
+    <div class="blase"><b>Warm-up, 2 Minuten:</b> Nenne so viele Gründe wie möglich, warum jemand <i>gern</i> in einer Warteschlange steht.</div>
+    <div class="blase mensch">Man trifft Leute · Vorfreude aufs Konzert · Zeit zum Nachdenken <span class="timer" style="font-size:13px;padding:1px 8px;margin-left:4px">1:24</span></div>
+    <div class="blase">Du hast das Problem gut beschrieben. Eine Frage dazu:<br><b>Für wen genau soll sich etwas ändern: für die Kunden, für das Service-Team oder für beide?</b></div>
+    <div class="regel"><b>Nur eine Frage, keine Beispiele.</b> Der Coach gibt hier keine Beispiel-Ideen, damit deine eigenen Gedanken im Mittelpunkt stehen.</div>
+  </aside>
+</main>
+
+<section class="begruendung">
+  <div class="innen">
+    <div><b>Aufgabe in eigenen Worten</b>Erste Phase im Creative Problem Solving: Aufgabe verstehen, bevor Ideen gesammelt werden (Isaksen &amp; Treffinger, 2004).</div>
+    <div><b>Eine Frage statt Antwort</b>Fragen treiben die Problemdefinition (Cardoso et al., 2016). Ein fragender KI-Modus erhält Vielfalt und Eigentümerschaft (Maier et al., 2026).</div>
+    <div><b>Keine Beispiele</b>KI-Beispiele fixieren und führen zu weniger, weniger vielfältigen Ideen (Wadinambiarachchi et al., 2024).</div>
+  </div>
+</section>
+</body>
+</html>

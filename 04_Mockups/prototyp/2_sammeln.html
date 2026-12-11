@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Prototyp 2 – Coach beim Sammeln</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="logo">Ideen<span>portal</span></div>
+  <span class="tag">Prototyp · Coach-Modul</span>
+  <div class="spacer"></div>
+  <button class="schalter" onclick="document.body.classList.toggle('ohne-begruendung')">Begründung ein/aus</button>
+  <div class="avatar">LM</div>
+</header>
+
+<section class="kampagne">
+  <small>Kampagne · noch 12 Tage</small>
+  <h1>Wie verkürzen wir die Wartezeit im Kundenservice?</h1>
+</section>
+
+<nav class="schritte">
+  <a class="schritt fertig" href="1_vorbereiten.html"><span class="nr">✓</span>Vorbereiten</a>
+  <span class="pfeil">›</span>
+  <a class="schritt aktiv" href="2_sammeln.html"><span class="nr">2</span>Sammeln</a>
+  <span class="pfeil">›</span>
+  <a class="schritt" href="3_vertiefen.html"><span class="nr">3</span>Vertiefen</a>
+  <a class="schritt einreichen" href="index.html"><span class="nr">→</span>Einreichen</a>
+</nav>
+
+<main class="haupt">
+  <div class="karte">
+    <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+      <div>
+        <h2>Möglichst viele Ideen sammeln</h2>
+        <p class="unter" style="margin:0">Menge vor Qualität. Bewertet wird erst später.</p>
+      </div>
+      <div class="spacer" style="flex:1"></div>
+      <div class="methoden">
+        <button class="methode an">Crazy 8</button>
+        <button class="methode">Superhelden</button>
+      </div>
+      <span class="timer">4:37</span>
+    </div>
+
+    <div class="raster">
+      <div class="kachel"><div class="n">1</div>Rückruf-Termin statt Warteschleife</div>
+      <div class="kachel"><div class="n">2</div>Die drei häufigsten Fragen als 1-Minuten-Video</div>
+      <div class="kachel"><div class="n">3</div>Montags mehr Leute in der Hotline</div>
+      <div class="kachel"><div class="n">4</div>Status der Bestellung per SMS, bevor jemand anruft</div>
+      <div class="kachel jetzt"><div class="n">5</div><span style="color:#b3b0be">Tippen oder sprechen …</span></div>
+      <div class="kachel leer">6</div>
+      <div class="kachel leer">7</div>
+      <div class="kachel leer">8</div>
+    </div>
+
+    <div class="reihe">
+      <button class="knopf leise">🎤 Idee einsprechen</button>
+      <span style="flex:1"></span>
+      <a class="knopf" href="3_vertiefen.html">Fertig, eine Idee auswählen</a>
+    </div>
+  </div>
+
+  <aside class="coach">
+    <div class="coach-kopf">
+      <div class="coach-icon">?</div>
+      <div><b>Ideen-Coach</b><span>still, solange du sammelst</span></div>
+    </div>
+
+    <div class="still" id="still">
+      <div class="gross">🤫</div>
+      Der Coach hält sich zurück.<br>Du bist dran.
+    </div>
+
+    <div class="stufe offen" id="s1">
+      <span class="s">1</span>
+      <div><b>Frage:</b> Was müsste passieren, damit niemand mehr anrufen <i>muss</i>?</div>
+    </div>
+    <div class="stufe zu" id="s2">
+      <span class="s">2</span>
+      <div id="t2"><b>Andere Branche:</b> gesperrt</div>
+    </div>
+    <div class="stufe zu" id="s3">
+      <span class="s">3</span>
+      <div id="t3"><b>Perspektivwechsel:</b> gesperrt</div>
+    </div>
+
+    <div class="reihe" style="margin-top:10px">
+      <button class="knopf zweit" id="hilfe" onclick="naechsteStufe()">Ich hänge fest – nächste Stufe</button>
+    </div>
+    <div class="regel"><b>Hilfe nur auf Wunsch, in Stufen.</b> Der Coach stellt Fragen und gibt Denkanstöße, aber keine fertigen Ideen.</div>
+  </aside>
+</main>
+
+<section class="begruendung">
+  <div class="innen">
+    <div><b>Coach schweigt</b>Ideen von der KI fixieren und verringern die Vielfalt (Wadinambiarachchi et al., 2024; Doshi &amp; Hauser, 2024). Darum sammelt der Mensch zuerst allein.</div>
+    <div><b>Hilfe in Stufen</b>Gestufte Hilfe statt fertiger Lösung (Salden et al., 2010). Der Mensch führt, die KI unterstützt (Maier et al., 2026).</div>
+    <div><b>Andere Branche &amp; Sprechen</b>Analogien aus fremden Bereichen fördern Kreativität (Liu et al., 2026). Die Eingabeart beeinflusst die Ideengenerierung (Hao et al., 2015).</div>
+  </div>
+</section>
+
+<script>
+  let stufe = 1;
+  const texte = {
+    2: '<b>Andere Branche:</b> Wie verkürzt ein Freizeitpark die gefühlte Wartezeit an der Achterbahn?',
+    3: '<b>Perspektivwechsel:</b> Stell dir vor, du bist eine Kundin, die nur nachts Zeit hat. Was bräuchtest du?'
+  };
+  function naechsteStufe() {
+    if (stufe >= 3) return;
+    stufe++;
+    const el = document.getElementById('s' + stufe);
+    el.classList.remove('zu'); el.classList.add('offen');
+    document.getElementById('t' + stufe).innerHTML = texte[stufe];
+    if (stufe === 3) document.getElementById('hilfe').textContent = 'Alle Stufen geöffnet';
+  }
+</script>
+</body>
+</html>
