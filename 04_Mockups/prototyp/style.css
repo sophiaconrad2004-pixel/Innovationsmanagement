@@ -126,6 +126,13 @@ textarea.eingabe { width: 100%; resize: vertical; font-family: inherit; }
   background: #fff; border: 1px solid var(--linie);
   border-radius: 12px 12px 4px 12px; margin-left: 30px;
 }
+.wer { font-size: 11px; font-weight: 700; color: var(--grau); text-transform: uppercase; letter-spacing: .5px; margin: 12px 0 -4px; }
+.wer.rechts { text-align: right; }
+.hmw {
+  margin-top: 14px; padding: 10px 14px; border-radius: 10px;
+  background: var(--lila-hell); border-left: 4px solid var(--lila); font-size: 15px;
+}
+.hmw small { display: block; font-size: 11px; font-weight: 700; color: var(--lila-dunkel); text-transform: uppercase; letter-spacing: .5px; }
 .regel {
   display: block; font-size: 12.5px; color: var(--grau);
   border-top: 1px dashed var(--lila-mittel); padding-top: 10px; margin-top: 12px;
