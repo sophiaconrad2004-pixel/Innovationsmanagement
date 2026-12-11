@@ -33,6 +33,21 @@ Beispiele als Denkanstoß:
 - Der Mensch schreibt den Text, die KI schlägt unterstützende Belege vor
 - Die Einreichung läuft komplett über einen KI-Assistenten, HYPE bekommt nur noch die fertige Idee
 
+## Ergebnis
+
+- **3 Prototypen**, wie die Einreichung (Phase Ideation) verbessert werden könnte
+- **1 Empfehlung** am Ende: welcher Vorschlag und warum
+
+## Prüfung und Termine
+
+| Wann | Was | Prototypen als |
+|---|---|---|
+| Do, 17.12.2026 | Zwischenpräsentation | Screenshots / statische Mock-ups |
+| Später (Termin offen) | Endpräsentation | Klickbare Prototypen |
+| Termin offen | Hausarbeit, 4 Seiten, über ein Paper | – |
+
+Die Prüfung besteht aus **2 Präsentationen** und **1 Hausarbeit** (4 Seiten über ein Paper).
+
 ## Material
 
 - Wettbewerber: [02_Recherche/Wettbewerber.md](02_Recherche/Wettbewerber.md)
